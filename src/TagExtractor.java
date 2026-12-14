@@ -41,7 +41,7 @@ public class TagExtractor
 
         try (Scanner in = new Scanner(file, StandardCharsets.UTF_8))
         {
-            in.useDelimiter("[^\\p{L}'\u2019]+");
+            in.useDelimiter("[^\\p{L}]+");
             while (in.hasNext())
             {
                 String word = clean(in.next());
